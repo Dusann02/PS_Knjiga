@@ -10,9 +10,10 @@ package model;
  */
 public enum Zanr {
     ROMAN,
-    POEZIJA,
+    DRAMA,
     ISTORIJSKI,
-    NAUCNA_FANTASTIKA,
+    FANTASTIKA,
     DETEKTIVSKI,
+    DECIJA,
     
 }
